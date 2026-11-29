@@ -48,3 +48,108 @@
 </ul>
 
 ---
+
+## Overview
+
+This problem asks you to swap every pair of adjacent nodes in a singly linked list and return the new head of the list.
+
+The key constraint is that you cannot swap node values. Instead, you must rearrange the node connections (pointers) themselves.
+
+What Does "Swap Every Two Adjacent Nodes" Mean?
+
+Given:
+
+1 -> 2 -> 3 -> 4
+
+
+Swap each adjacent pair:
+
+(1,2) (3,4)
+
+
+Result:
+
+2 -> 1 -> 4 -> 3
+
+
+Output:
+
+[2,1,4,3]
+
+Examples
+Example 1
+
+Input:
+
+1 -> 2 -> 3 -> 4
+
+
+Process:
+
+1 <-> 2  becomes  2 -> 1
+3 <-> 4  becomes  4 -> 3
+
+
+Output:
+
+2 -> 1 -> 4 -> 3
+
+Example 2
+
+Input:
+
+[]
+
+
+Output:
+
+[]
+
+
+An empty list has nothing to swap.
+
+Example 3
+
+Input:
+
+1
+
+
+Output:
+
+1
+
+
+A single node has no partner to swap with.
+
+Example 4
+
+Input:
+
+1 -> 2 -> 3
+
+
+Swap first pair:
+
+2 -> 1 -> 3
+
+
+The last node remains unchanged because no adjacent partner exists.
+
+Output:
+
+[2,1,3]
+
+Important Constraint
+
+This is not allowed:
+
+1 -> 2
+
+
+becoming
+
+2 -> 1
+
+
+by simply exchanging the values stored inside the nodes.
