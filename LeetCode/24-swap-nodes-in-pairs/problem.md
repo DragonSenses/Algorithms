@@ -49,13 +49,13 @@
 
 ---
 
-## Overview
+## **Problem Overview: Swap Nodes in Pairs**
 
-This problem asks you to swap every pair of adjacent nodes in a singly linked list and return the new head of the list.
+Given the head of a singly linked list, swap every two adjacent nodes and return the new head of the list.
 
-The key constraint is that you cannot swap node values. Instead, you must rearrange the node connections (pointers) themselves.
+**Important:** You may not modify the values stored in the nodes. Only the node connections (`next` pointers) can be changed.
 
-What Does "Swap Every Two Adjacent Nodes" Mean?
+### Example Transformation
 
 Given:
 
@@ -64,7 +64,7 @@ Given:
 
 Swap each adjacent pair:
 
-(1,2) (3,4)
+(1, 2) (3, 4)
 
 
 Result:
@@ -76,8 +76,9 @@ Output:
 
 [2,1,4,3]
 
-Examples
-Example 1
+### Examples
+
+#### Example 1
 
 Input:
 
@@ -94,7 +95,7 @@ Output:
 
 2 -> 1 -> 4 -> 3
 
-Example 2
+#### Example 2
 
 Input:
 
@@ -108,7 +109,7 @@ Output:
 
 An empty list has nothing to swap.
 
-Example 3
+#### Example 3
 
 Input:
 
@@ -122,7 +123,7 @@ Output:
 
 A single node has no partner to swap with.
 
-Example 4
+#### Example 4
 
 Input:
 
@@ -140,16 +141,14 @@ Output:
 
 [2,1,3]
 
-Important Constraint
+### Key Constraint
 
-This is not allowed:
+The following approach is not allowed:
 
 1 -> 2
-
 
 becoming
 
 2 -> 1
 
-
-by simply exchanging the values stored inside the nodes.
+by swapping the values stored inside the nodes.
