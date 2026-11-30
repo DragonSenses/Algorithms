@@ -49,6 +49,10 @@
 
 ---
 
+# Solution
+
+- [Iterative Approach](#iterative-approach)
+
 ## **Problem Overview: Swap Nodes in Pairs**
 
 Given the head of a singly linked list, swap every two adjacent nodes and return the new head of the list.
@@ -152,3 +156,7 @@ becoming
 2 -> 1
 
 by swapping the values stored inside the nodes.
+
+# Iterative Approach
+
+During each iteration, we identify a pair of nodes, swap their connections, and then move to the next pair. If the list contains an odd number of nodes, the final node remains unchanged because it has no adjacent partner to swap with.
