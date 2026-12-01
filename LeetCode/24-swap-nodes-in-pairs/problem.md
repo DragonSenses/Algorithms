@@ -159,4 +159,21 @@ by swapping the values stored inside the nodes.
 
 # Iterative Approach
 
+## **Intuition**
+
+Since we are not allowed to swap node values, we must physically rearrange the nodes by updating their `next` pointers.
+
+For every adjacent pair of nodes, we want to transform:
+
+`first -> second`
+
+into:
+
+`second -> first`
+
+
+The challenge is preserving the connections to the rest of the list while performing the swap.
+
+A sentinel node is useful because the first swap changes the head of the list. By placing a sentinel node before the head, every pair can be processed uniformly, including the first pair.
+
 During each iteration, we identify a pair of nodes, swap their connections, and then move to the next pair. If the list contains an odd number of nodes, the final node remains unchanged because it has no adjacent partner to swap with.
