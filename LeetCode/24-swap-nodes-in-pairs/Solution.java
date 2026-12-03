@@ -5,6 +5,9 @@ class Solution {
       return head;
     }
 
-    return head;
+    ListNode sentinel = new ListNode(0);
+    sentinel.next = head;
+
+    return sentinel.next;
   }
 }
