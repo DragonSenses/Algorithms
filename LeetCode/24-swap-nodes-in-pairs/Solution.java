@@ -8,6 +8,8 @@ class Solution {
     ListNode sentinel = new ListNode(0);
     sentinel.next = head;
 
+    ListNode prev = sentinel;
+
     return sentinel.next;
   }
 }
