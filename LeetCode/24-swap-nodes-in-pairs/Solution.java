@@ -10,6 +10,12 @@ class Solution {
 
     ListNode prev = sentinel;
 
+    while (prev.next != null && prev.next.next != null) {
+
+      ListNode first = prev.next;
+      ListNode second = first.next;
+    }
+
     return sentinel.next;
   }
 }
