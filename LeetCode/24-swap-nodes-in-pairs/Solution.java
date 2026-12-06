@@ -14,6 +14,8 @@ class Solution {
 
       ListNode first = prev.next;
       ListNode second = first.next;
+
+      first.next = second.next;
     }
 
     return sentinel.next;
