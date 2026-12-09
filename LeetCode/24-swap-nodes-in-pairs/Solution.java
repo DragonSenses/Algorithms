@@ -19,6 +19,8 @@ class Solution {
       second.next = first;
       prev.next = second;
 
+      prev = first;
+
     }
 
     return sentinel.next;
