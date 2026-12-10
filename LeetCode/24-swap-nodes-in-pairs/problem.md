@@ -177,3 +177,41 @@ The challenge is preserving the connections to the rest of the list while perfor
 A sentinel node is useful because the first swap changes the head of the list. By placing a sentinel node before the head, every pair can be processed uniformly, including the first pair.
 
 During each iteration, we identify a pair of nodes, swap their connections, and then move to the next pair. If the list contains an odd number of nodes, the final node remains unchanged because it has no adjacent partner to swap with.
+
+## **Implementation**
+
+### Java
+
+```java
+class Solution {
+  public ListNode swapPairs(ListNode head) {
+    if (head == null || head.next == null) {
+      return head;
+    }
+
+    // sentinel node simplifies handling swaps involving the head.
+    ListNode sentinel = new ListNode(0);
+    sentinel.next = head;
+
+    // Points to the node before the current pair.
+    ListNode prev = sentinel;
+
+    // Continue while a complete pair exists.
+    while (prev.next != null && prev.next.next != null) {
+
+      ListNode first = prev.next;
+      ListNode second = first.next;
+
+      // Rewire pointers to swap the pair.
+      first.next = second.next;
+      second.next = first;
+      prev.next = second;
+
+      // Move to the next pair.
+      prev = first;
+    }
+
+    return sentinel.next;
+  }
+}
+```
