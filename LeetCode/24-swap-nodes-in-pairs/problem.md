@@ -178,6 +178,22 @@ A sentinel node is useful because the first swap changes the head of the list. B
 
 During each iteration, we identify a pair of nodes, swap their connections, and then move to the next pair. If the list contains an odd number of nodes, the final node remains unchanged because it has no adjacent partner to swap with.
 
+## **Algorithm**
+
+1. Create a `sentinel` node that points to the head of the list.
+2. Initialize a pointer `prev` to the `sentinel` node.
+3. While there are at least two nodes available to swap:
+  1. Let `first` be the first node in the current pair.
+  2. Let `second` be the second node in the current pair.
+  3. Store the node that comes after the pair.
+  4. Update pointers so that:
+    * second points to `first`
+    * `first` points to the next section of the list
+    * `prev` points to second
+  5. Move `prev` to `first`, which is now the tail of the swapped pair.
+4. Continue until fewer than two nodes remain.
+5. Return `sentinel.next` as the new head of the list.
+
 ## **Implementation**
 
 ### Java
