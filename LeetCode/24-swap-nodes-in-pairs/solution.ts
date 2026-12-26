@@ -12,5 +12,8 @@ class ListNode {
 }
 
 function swapPairs(head: ListNode | null): ListNode | null {
-    
+  if (head === null || head.next === null) {
+    return head;
+  }
+
 };
