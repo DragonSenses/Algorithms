@@ -16,4 +16,6 @@ function swapPairs(head: ListNode | null): ListNode | null {
     return head;
   }
 
+  const sentinel = new ListNode(0, head);
+
 };
