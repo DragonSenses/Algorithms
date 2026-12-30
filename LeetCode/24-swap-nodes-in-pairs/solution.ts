@@ -21,6 +21,8 @@ function swapPairs(head: ListNode | null): ListNode | null {
   let prev: ListNode = sentinel;
 
   while (prev.next !== null && prev.next.next !== null) {
-    
+      
+    const first = prev.next;
+    const second = first.next!;
   }
 };
