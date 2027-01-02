@@ -28,5 +28,6 @@ function swapPairs(head: ListNode | null): ListNode | null {
     // Rewire pointers to swap the pair.
     first.next = second.next;
     second.next = first;
+    prev.next = second;
   }
 };
